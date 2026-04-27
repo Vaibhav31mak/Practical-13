@@ -1,0 +1,22 @@
+﻿@model IEnumerable<Test2.Models.EmployeeCountByDesignationViewModel>
+
+<h2>Employee Count by Designation</h2>
+
+<p>
+    @Html.ActionLink("Back to List", "Index", null, new { @class = "btn btn-primary" })
+</p>
+
+<table class="table table-bordered">
+    <tr>
+        <th>Designation</th>
+        <th>Count</th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.DesignationName</td>
+            <td>@item.Count</td>
+        </tr>
+    }
+</table>
