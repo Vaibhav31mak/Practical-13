@@ -10,6 +10,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution 
 		.gitignore = .gitignore
 	EndProjectSection
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Test2", "Test2\Test2.csproj", "{25101C9C-A64E-420B-A7A1-0D0B8CDB06AF}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -20,6 +22,10 @@ Global
 		{C936B146-8719-45EE-A684-9531FECFC75B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C936B146-8719-45EE-A684-9531FECFC75B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{C936B146-8719-45EE-A684-9531FECFC75B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{25101C9C-A64E-420B-A7A1-0D0B8CDB06AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{25101C9C-A64E-420B-A7A1-0D0B8CDB06AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{25101C9C-A64E-420B-A7A1-0D0B8CDB06AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{25101C9C-A64E-420B-A7A1-0D0B8CDB06AF}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
